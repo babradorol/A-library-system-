@@ -1,22 +1,49 @@
-public class LibrarySystem {
+import java.util.Scanner;
+
+22333public class main {
 
     public static void main(String[] args) {
 
-        Member member = new Member(124, "Rhyan", "rynn@mail.com", "097865432");
-        Book book = new Book(1, "Titanic", "Oceans", true);
-        Librarian librarian = new Librarian(1, "Maureen", "Mohh@mail.com", "09876890", "Admin");
+        Scanner sc = new Scanner(System.in);
 
-        member.displayInfo();
-        book.viewDetails();
-        librarian.displayInfo();
+        try {
 
-        member.borrowItem();
-        book.borrowItem();
+            System.out.print("Member ID: ");
+            int id = sc.nextInt();
+            sc.nextLine();
 
-        LoanTransaction transaction =
-                new LoanTransaction(5001, member, book, "14 Feb 2026");
+            System.out.print("Member Name: ");
+            String name = sc.nextLine();
 
-        transaction.viewTransactionDetails();
-        transaction.completeReturn("20 Feb 2026");
+            Member member = new Member(id, name, "email@mail.com", "070000000");
+
+
+            System.out.print("Book ID: ");
+            int bookId = sc.nextInt();
+            sc.nextLine();
+
+            System.out.print("Book Title: ");
+            String title = sc.nextLine();
+
+            Book book = new Book(bookId, title, "Author", true);
+
+
+            member.displayInfo();
+            book.viewDetails();
+
+            member.borrowItem();
+            book.borrowItem();
+
+        }
+
+        catch (Exception e) {
+            System.out.println("Invalid input.");
+        }
+
+        finally {
+            System.out.println("See you next time");
+        }
+
+        sc.close();
     }
 }
