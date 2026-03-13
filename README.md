@@ -32,5 +32,6 @@ These exceptions make the program **safe and prevent crashes**.
 ---
 
 ## How to Run
-1. Open **terminal** (Windows) or **command prompt** (Mac/Linux)  
-2. Go to your **project folder** containing all `.java` files:  
+1. Open **terminal** (Windows)
+    
+3. Go to your **project folder** containing all `.java` files:  
