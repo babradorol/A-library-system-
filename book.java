@@ -23,8 +23,12 @@ class Book extends LibraryItem implements Loanable {
         System.out.println("Book: " + title + " Author: " + author);
     }
 
-    public static void main(String[] args) {
-        Book b = new Book(1, "The promise", "Babra", true);
-        b.viewDetails();
+    
+    public String getAuthor() {
+        return author;
+    }
+
+    public String getTitle() {
+        return title;
     }
 }
